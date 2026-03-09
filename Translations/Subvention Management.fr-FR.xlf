@@ -1,0 +1,2184 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="urn:oasis:names:tc:xliff:document:1.2 xliff-core-1.2-transitional.xsd">
+  <file datatype="plaintext" source-language="en" target-language="fr-FR" original="Subvention Management.g.xlf">
+    <body>
+      <group id="body">
+        <trans-unit id="Table 2529672130 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Subvention</source>
+          <target>Subvention</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table ALMSub_Subvention - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2529672130 - NamedType 1302975608" size-unit="char" translate="yes" xml:space="preserve">
+          <source>%1\You cannot use the same dimension twice in the same setup.</source>
+          <target>%1\Vous ne pouvez pas utiliser le même axe analytique deux fois dans le même paramètrage.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table ALMSub_Subvention - NamedType Text023</note>
+        </trans-unit>
+        <trans-unit id="Table 2529672130 - NamedType 335026445" size-unit="char" translate="yes" xml:space="preserve">
+          <source>The Subvention No. %1 already exists.</source>
+          <target>La subvention n° %1 existe déjà.</target>
+          <note from="Developer" annotates="general" priority="2">%1=Subvention No.</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table ALMSub_Subvention - NamedType Text051Lbl</note>
+        </trans-unit>
+        <trans-unit id="Table 2529672130 - Field 4256799019 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Accepted Percentage %</source>
+          <target>Pourcentage accepté %</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table ALMSub_Subvention - Field Accepted Percentage - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2529672130 - Field 584157061 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Approval Date</source>
+          <target>Date d'approbation</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table ALMSub_Subvention - Field Approval Date - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2529672130 - Field 3461834954 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Description</source>
+          <target>Description</target>
+          <target>Désignation</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table ALMSub_Subvention - Field Description - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2529672130 - Field 3322554545 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Dimension Set ID</source>
+          <target>ID ensemble de dimensions</target>
+          <target>ID ensemble d’axes analytiques</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table ALMSub_Subvention - Field Dimension Set ID - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2529672130 - Field 455293407 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Disbursed Amount</source>
+          <target>Montant décaissé</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table ALMSub_Subvention - Field Disbursed Amount - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2529672130 - Field 2649176925 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>End Date</source>
+          <target>Date fin</target>
+          <target>Date de fin</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table ALMSub_Subvention - Field End Date - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2529672130 - Field 3448139838 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Funding Organization</source>
+          <target>Organisme de financement</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table ALMSub_Subvention - Field Funding Organization - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2529672130 - Field 3448139838 - Method 2126772001 - NamedType 705706828" size-unit="char" translate="yes" xml:space="preserve">
+          <source>The %1 does not exist in your bank list.</source>
+          <target>Le %1 n'existe pas dans votre liste bancaire.</target>
+          <note from="Developer" annotates="general" priority="2">%1=Funding Organization</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table ALMSub_Subvention - Field Funding Organization - Method OnValidate - NamedType GetText021</note>
+        </trans-unit>
+        <trans-unit id="Table 2529672130 - Field 1861213814 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Global Dimension 1 Filter</source>
+          <target>Filtre axe analytique principal 1</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table ALMSub_Subvention - Field Global Dimension 1 Filter - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2529672130 - Field 588326355 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Global Dimension 2 Filter</source>
+          <target>Filtre axe analytique principal 2</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table ALMSub_Subvention - Field Global Dimension 2 Filter - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2529672130 - Field 3286276488 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Invoices</source>
+          <target>Factures</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table ALMSub_Subvention - Field No. of Invoices - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2529672130 - Field 1126820375 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Posted Invoices</source>
+          <target>Factures enregistrées</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table ALMSub_Subvention - Field No. of Posted Invoices - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2529672130 - Field 768625092 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Projects</source>
+          <target>Projets</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table ALMSub_Subvention - Field No. of Projects - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2529672130 - Field 1351594800 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>No. Series</source>
+          <target>Souches de n°</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table ALMSub_Subvention - Field No. Series - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2529672130 - Field 2790250550 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Posting Group Subvention</source>
+          <target>Groupe comptabilisation subvention</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table ALMSub_Subvention - Field Posting Group Subvention - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2529672130 - Field 863923670 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Project No.</source>
+          <target>N° projet</target>
+          <target>N° de projet</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table ALMSub_Subvention - Field Project No. - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2529672130 - Field 358029708 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Receipt Date</source>
+          <target>Date de réception</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table ALMSub_Subvention - Field Receipt Date - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2529672130 - Field 670912456 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Requested Amount</source>
+          <target>Montant demandé</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table ALMSub_Subvention - Field Requested Amount - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2529672130 - Field 1577567912 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Shortcut Dimension 1 Code</source>
+          <target>Code raccourci axe 1</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table ALMSub_Subvention - Field Shortcut Dimension 1 Code - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2529672130 - Field 1003760969 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Shortcut Dimension 2 Code</source>
+          <target>Code raccourci axe 2</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table ALMSub_Subvention - Field Shortcut Dimension 2 Code - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2529672130 - Field 781257514 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Shortcut Dimension 3 Code</source>
+          <target>Code raccourci axe 3</target>
+          <target>Code raccourci axe 3</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table ALMSub_Subvention - Field Shortcut Dimension 3 Code - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2529672130 - Field 2711388939 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Shortcut Dimension 4 Code</source>
+          <target>Code raccourci axe 4</target>
+          <target>Code raccourci axe 4</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table ALMSub_Subvention - Field Shortcut Dimension 4 Code - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2529672130 - Field 405681708 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Shortcut Dimension 5 Code</source>
+          <target>Code raccourci axe 5</target>
+          <target>Code raccourci axe 5</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table ALMSub_Subvention - Field Shortcut Dimension 5 Code - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2529672130 - Field 4126842061 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Shortcut Dimension 6 Code</source>
+          <target>Code raccourci axe 6</target>
+          <target>Code raccourci axe 6</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table ALMSub_Subvention - Field Shortcut Dimension 6 Code - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2529672130 - Field 2765633070 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Shortcut Dimension 7 Code</source>
+          <target>Code raccourci axe 7</target>
+          <target>Code raccourci axe 7</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table ALMSub_Subvention - Field Shortcut Dimension 7 Code - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2529672130 - Field 785667711 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Shortcut Dimension 8 Code</source>
+          <target>Code raccourci axe 8</target>
+          <target>Code raccourci axe 8</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table ALMSub_Subvention - Field Shortcut Dimension 8 Code - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2529672130 - Field 513339096 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Status</source>
+          <target>Statut</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table ALMSub_Subvention - Field Status - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2529672130 - Field 3781646986 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Subvention Duration (Years)</source>
+          <target>Durée de subvention (Année)</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table ALMSub_Subvention - Field Subvention Duration (Years) - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2529672130 - Field 3888648566 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Subvention Name</source>
+          <target>Nom de la subvention</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table ALMSub_Subvention - Field Subvention Name - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2529672130 - Field 343716862 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Subvention No.</source>
+          <target>Numéro de subvention</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table ALMSub_Subvention - Field Subvention No. - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2529672130 - Field 1242119031 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Subvention Type</source>
+          <target>Type de subvention</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table ALMSub_Subvention - Field Subvention Type - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2529672130 - Field 4175242273 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Total Budget</source>
+          <target>Budget total</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table ALMSub_Subvention - Field Total Budget - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 4211757855 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Subvention Budget Line</source>
+          <target>Ligne budgétaire de subvention</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table ALMSub_Subvention Budget Line - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 4211757855 - NamedType 1302975608" size-unit="char" translate="yes" xml:space="preserve">
+          <source>%1\You cannot use the same dimension twice in the same setup.</source>
+          <target>%1\Vous ne pouvez pas utiliser le même axe analytique deux fois dans le même paramètrage.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table ALMSub_Subvention Budget Line - NamedType Text023</note>
+        </trans-unit>
+        <trans-unit id="Table 4211757855 - Field 331178208 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Consumed Amount</source>
+          <target>Montant consommé</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table ALMSub_Subvention Budget Line - Field Consumed Amount - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 4211757855 - Field 1452906403 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Consumption Date</source>
+          <target>Date de consommation</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table ALMSub_Subvention Budget Line - Field Consumption Date - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 4211757855 - Field 4176871437 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Invoiced (Total Price)</source>
+          <target>Facturé (prix total)</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table ALMSub_Subvention Budget Line - Field Contract (Invoiced Price) - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 4211757855 - Field 2438777144 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Billable (Total Price)</source>
+          <target>Facturable (prix total)</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table ALMSub_Subvention Budget Line - Field Contract (Total Price) - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 4211757855 - Field 3322554545 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Dimension Set ID</source>
+          <target>ID ensemble de dimensions</target>
+          <target>ID ensemble d’axes analytiques</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table ALMSub_Subvention Budget Line - Field Dimension Set ID - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 4211757855 - Field 2649176925 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>End Date</source>
+          <target>Date fin</target>
+          <target>Date de fin</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table ALMSub_Subvention Budget Line - Field End Date - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 4211757855 - Field 2113120044 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Expense Type</source>
+          <target>Type de dépense</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table ALMSub_Subvention Budget Line - Field Expense Type - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 4211757855 - Field 1303377601 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Dimension 1</source>
+          <target>Axe analytique 1</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table ALMSub_Subvention Budget Line - Field Global Dimension 1 Code - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 4211757855 - Field 1337243520 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Dimension 2</source>
+          <target>Axe analytique 2</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table ALMSub_Subvention Budget Line - Field Global Dimension 2 Code - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 4211757855 - Field 1908272084 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Job No.</source>
+          <target>N° projet</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table ALMSub_Subvention Budget Line - Field Job No. - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 4211757855 - Field 561421623 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Job Task No.</source>
+          <target>N° tâche projet</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table ALMSub_Subvention Budget Line - Field Job Task No. - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 4211757855 - Field 395609334 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Project Task Type</source>
+          <target>Type de tâche projet</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table ALMSub_Subvention Budget Line - Field Job Task Type - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 4211757855 - Field 3320823955 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Line No.</source>
+          <target>N° ligne</target>
+          <target>Numéro de ligne</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table ALMSub_Subvention Budget Line - Field Line No. - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 4211757855 - Field 469475598 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Period No.</source>
+          <target>N° période</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table ALMSub_Subvention Budget Line - Field Period No. - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 4211757855 - Field 2890855359 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Schedule (Total Cost)</source>
+          <target>Budget (coût total)</target>
+          <target>Budget (Coût total)</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table ALMSub_Subvention Budget Line - Field Schedule (Total Cost) - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 4211757855 - Field 3812295981 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Budget (Total Price)</source>
+          <target>Budget (prix total)</target>
+          <target>Budget (Prix total)</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table ALMSub_Subvention Budget Line - Field Schedule (Total Price) - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 4211757855 - Field 2711388939 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Shortcut Dimension 4 Code</source>
+          <target>Code raccourci axe 4</target>
+          <target>Code raccourci axe 4</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table ALMSub_Subvention Budget Line - Field Shortcut Dimension 4 Code - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 4211757855 - Field 405681708 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Shortcut Dimension 5 Code</source>
+          <target>Code raccourci axe 5</target>
+          <target>Code raccourci axe 5</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table ALMSub_Subvention Budget Line - Field Shortcut Dimension 5 Code - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 4211757855 - Field 4126842061 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Shortcut Dimension 6 Code</source>
+          <target>Code raccourci axe 6</target>
+          <target>Code raccourci axe 6</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table ALMSub_Subvention Budget Line - Field Shortcut Dimension 6 Code - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 4211757855 - Field 2765633070 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Shortcut Dimension 7 Code</source>
+          <target>Code raccourci axe 7</target>
+          <target>Code raccourci axe 7</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table ALMSub_Subvention Budget Line - Field Shortcut Dimension 7 Code - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 4211757855 - Field 785667711 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Shortcut Dimension 8 Code</source>
+          <target>Code raccourci axe 8</target>
+          <target>Code raccourci axe 8</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table ALMSub_Subvention Budget Line - Field Shortcut Dimension 8 Code - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 4211757855 - Field 474480784 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Start Date</source>
+          <target>Date début</target>
+          <target>Date de début</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table ALMSub_Subvention Budget Line - Field Start Date - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 4211757855 - Field 343716862 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Subvention No.</source>
+          <target>Numéro de subvention</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table ALMSub_Subvention Budget Line - Field Subvention No. - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 4211757855 - Field 478049462 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Totaling</source>
+          <target>Totalisation</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table ALMSub_Subvention Budget Line - Field Totaling - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1418273943 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Buffer Analyse</source>
+          <target>Buffer Analyse</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="NAB AL Tool Refresh Xlf" annotates="general" priority="3">New translation.</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table ALM_AnalysisBuffer - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1418273943 - Field 2777694911 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>% Répartition</source>
+          <target>% Répartition</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="NAB AL Tool Refresh Xlf" annotates="general" priority="3">New translation.</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table ALM_AnalysisBuffer - Field Allocation % - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1418273943 - Field 1561126308 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Coût Prévisionnel</source>
+          <target>Coût Prévisionnel</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="NAB AL Tool Refresh Xlf" annotates="general" priority="3">New translation.</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table ALM_AnalysisBuffer - Field Cost Forecast - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1418273943 - Field 3342944453 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Coût Réalisé</source>
+          <target>Coût Réalisé</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="NAB AL Tool Refresh Xlf" annotates="general" priority="3">New translation.</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table ALM_AnalysisBuffer - Field Cost Realized - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1418273943 - Field 3088674938 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Écart Coût</source>
+          <target>Écart Coût</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="NAB AL Tool Refresh Xlf" annotates="general" priority="3">New translation.</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table ALM_AnalysisBuffer - Field Cost Variance - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1418273943 - Field 2991555307 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Description Projet</source>
+          <target>Description Projet</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="NAB AL Tool Refresh Xlf" annotates="general" priority="3">New translation.</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table ALM_AnalysisBuffer - Field Job Description - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1418273943 - Field 1908272084 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>N° Projet</source>
+          <target>N° Projet</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="NAB AL Tool Refresh Xlf" annotates="general" priority="3">New translation.</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table ALM_AnalysisBuffer - Field Job No. - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1418273943 - Field 3737585513 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Qté Prévisionnelle</source>
+          <target>Qté Prévisionnelle</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="NAB AL Tool Refresh Xlf" annotates="general" priority="3">New translation.</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table ALM_AnalysisBuffer - Field Qty Forecast - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1418273943 - Field 1077201208 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Qté Réalisée</source>
+          <target>Qté Réalisée</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="NAB AL Tool Refresh Xlf" annotates="general" priority="3">New translation.</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table ALM_AnalysisBuffer - Field Qty Realized - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1418273943 - Field 2902851687 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Nom Ressource</source>
+          <target>Nom Ressource</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="NAB AL Tool Refresh Xlf" annotates="general" priority="3">New translation.</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table ALM_AnalysisBuffer - Field Resource Name - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1418273943 - Field 3961767479 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>N° Ressource</source>
+          <target>N° Ressource</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="NAB AL Tool Refresh Xlf" annotates="general" priority="3">New translation.</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table ALM_AnalysisBuffer - Field Resource No. - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3448139838 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Funding Organization</source>
+          <target>Organisme de financement</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Funding Organization - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3448139838 - NamedType 1302975608" size-unit="char" translate="yes" xml:space="preserve">
+          <source>%1\You cannot use the same dimension twice in the same setup.</source>
+          <target>%1\Vous ne pouvez pas utiliser le même axe analytique deux fois dans le même paramètrage.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Funding Organization - NamedType Text023</note>
+        </trans-unit>
+        <trans-unit id="Table 3448139838 - Field 664764651 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Cumulative Amount</source>
+          <target>Montant cumulé</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Funding Organization - Field Cumulative Amount - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3448139838 - Field 3322554545 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Dimension Set ID</source>
+          <target>ID ensemble de dimensions</target>
+          <target>ID ensemble d’axes analytiques</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Funding Organization - Field Dimension Set ID - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3448139838 - Field 2639525805 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Duration (Years)</source>
+          <target>Durée (Année)</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Funding Organization - Field Duration (Years) - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3448139838 - Field 4047539237 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Funding Organization Description</source>
+          <target>Description Organisme de financement</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Funding Organization - Field Funding Organization Desc - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3448139838 - Field 1915615823 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Funding Organization No.</source>
+          <target>Code Organisme de financement</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Funding Organization - Field Funding Organization No. - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3448139838 - Field 1915851633 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Posting Group</source>
+          <target>Groupe comptabilisation</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Funding Organization - Field Posting Group - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3448139838 - Field 1577567912 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Shortcut Dimension 1 Code</source>
+          <target>Code raccourci axe 1</target>
+          <target>Code raccourci axe 1</target>
+          <target>Code Raccourci axe 1</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Funding Organization - Field Shortcut Dimension 1 Code - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3448139838 - Field 1003760969 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Shortcut Dimension 2 Code</source>
+          <target>Code raccourci axe 2</target>
+          <target>Code raccourci axe 2</target>
+          <target>Code Raccourci axe 2</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Funding Organization - Field Shortcut Dimension 2 Code - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3448139838 - Field 781257514 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Shortcut Dimension 3 Code</source>
+          <target>Code raccourci axe 3</target>
+          <target>Code raccourci axe 3</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Funding Organization - Field Shortcut Dimension 3 Code - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3448139838 - Field 2711388939 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Shortcut Dimension 4 Code</source>
+          <target>Code raccourci axe 4</target>
+          <target>Code raccourci axe 4</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Funding Organization - Field Shortcut Dimension 4 Code - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3448139838 - Field 405681708 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Shortcut Dimension 5 Code</source>
+          <target>Code raccourci axe 5</target>
+          <target>Code raccourci axe 5</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Funding Organization - Field Shortcut Dimension 5 Code - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3448139838 - Field 4126842061 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Shortcut Dimension 6 Code</source>
+          <target>Code raccourci axe 6</target>
+          <target>Code raccourci axe 6</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Funding Organization - Field Shortcut Dimension 6 Code - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3448139838 - Field 2765633070 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Shortcut Dimension 7 Code</source>
+          <target>Code raccourci axe 7</target>
+          <target>Code raccourci axe 7</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Funding Organization - Field Shortcut Dimension 7 Code - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3448139838 - Field 785667711 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Shortcut Dimension 8 Code</source>
+          <target>Code raccourci axe 8</target>
+          <target>Code raccourci axe 8</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Funding Organization - Field Shortcut Dimension 8 Code - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3448139838 - Field 1242119031 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Subvention Type</source>
+          <target>Type de subvention</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Funding Organization - Field Subvention Type - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3284069262 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Invoicing Monthes</source>
+          <target>Mois de facturation</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Invoicing Monthes - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3284069262 - Field 1953846482 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>April</source>
+          <target>Avril</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Invoicing Monthes - Field April - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3284069262 - Field 1616698387 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>August</source>
+          <target>Äout</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Invoicing Monthes - Field August - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3284069262 - Field 3004954119 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Code</source>
+          <target>Code</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Invoicing Monthes - Field Code - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3284069262 - Field 3483194681 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>December</source>
+          <target>Décembre</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Invoicing Monthes - Field December - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3284069262 - Field 3461834954 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Description</source>
+          <target>Description</target>
+          <target>Désignation</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Invoicing Monthes - Field Description - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3284069262 - Field 1211292400 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>February</source>
+          <target>Février</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Invoicing Monthes - Field February - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3284069262 - Field 1051135142 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>January</source>
+          <target>Janvier</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Invoicing Monthes - Field January - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3284069262 - Field 3896244062 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>July</source>
+          <target>Juillet</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Invoicing Monthes - Field July - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3284069262 - Field 1095908848 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>June</source>
+          <target>Juin</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Invoicing Monthes - Field June - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3284069262 - Field 2594689039 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>March</source>
+          <target>Mars</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Invoicing Monthes - Field March - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3284069262 - Field 322581351 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>May</source>
+          <target>Mai</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Invoicing Monthes - Field May - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3284069262 - Field 690727694 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>November</source>
+          <target>Novembre</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Invoicing Monthes - Field November - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3284069262 - Field 3035139862 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>October</source>
+          <target>Octobre</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Invoicing Monthes - Field October - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3284069262 - Field 1594031793 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>September</source>
+          <target>Septembre</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Invoicing Monthes - Field September - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 629926261 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Resource Cost History</source>
+          <target>Historique des coûts des ressources</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="NAB AL Tool Refresh Xlf" annotates="general" priority="3">Suggested translation inserted.</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Resource Cost History - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 629926261 - Field 458406397 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Ending Date</source>
+          <target>Date fin</target>
+          <target>Date de fin</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="NAB AL Tool Refresh Xlf" annotates="general" priority="3">Suggested translation inserted.</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Resource Cost History - Field Ending Date - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 629926261 - Field 3320823955 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Line No.</source>
+          <target>N° ligne</target>
+          <target>Numéro de ligne</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="NAB AL Tool Refresh Xlf" annotates="general" priority="3">Suggested translation inserted.</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Resource Cost History - Field Line No. - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 629926261 - Field 3961767479 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Resource No.</source>
+          <target>Resource No.</target>
+          <target>N° Ressource</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="NAB AL Tool Refresh Xlf" annotates="general" priority="3">Suggested translation inserted.</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Resource Cost History - Field Resource No. - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 629926261 - Field 460889064 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Starting Date</source>
+          <target>Date début</target>
+          <target>Date de début</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="NAB AL Tool Refresh Xlf" annotates="general" priority="3">Suggested translation inserted.</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Resource Cost History - Field Starting Date - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 629926261 - Field 381961415 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Unit Cost</source>
+          <target>Coût unitaire</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="NAB AL Tool Refresh Xlf" annotates="general" priority="3">Suggested translation inserted.</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Resource Cost History - Field Unit Cost - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3659423817 - Field 3139390123 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>PM User ID</source>
+          <target>ID chef de projet</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Resource PM Link - Field PM User ID - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3659423817 - Field 3548380005 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>PM User Name</source>
+          <target>Nom chef de projet</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Resource PM Link - Field PM User Name - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3659423817 - Field 863923670 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Project No.</source>
+          <target>N° projet</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Resource PM Link - Field Project No. - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3659423817 - Field 3063762278 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Resource Group No.</source>
+          <target>N° groupe de ressources</target>
+          <target>N° groupe ressources</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Resource PM Link - Field Resource Group No. - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3659423817 - Field 2902851687 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Resource Name</source>
+          <target>Nom ressource</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Resource PM Link - Field Resource Name - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3659423817 - Field 3961767479 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Resource No.</source>
+          <target>Resource No.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Resource PM Link - Field Resource No. - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3303847119 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Setup Posting Group Subvention</source>
+          <target>Paramètre groupe comptabilisation subvention</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Setup Posting Group Subvention - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3303847119 - NamedType 3752334001" size-unit="char" translate="yes" xml:space="preserve">
+          <source>(CONFLICT)</source>
+          <target>(CONFLIT)</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Setup Posting Group Subvention - NamedType Text002</note>
+        </trans-unit>
+        <trans-unit id="Table 3303847119 - NamedType 95063322" size-unit="char" translate="yes" xml:space="preserve">
+          <source>%1 can not be (CONFLICT). This name is used internally by the system.</source>
+          <target>%1 ne peut pas être (CONFLICT). Ce nom est utilisé en interne par le système.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Setup Posting Group Subvention - NamedType Text003</note>
+        </trans-unit>
+        <trans-unit id="Table 3303847119 - Field 3543129988 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Blocked</source>
+          <target>Bloqué</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Setup Posting Group Subvention - Field Blocked - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3303847119 - Field 3004954119 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Dimension Code</source>
+          <target>Code axe</target>
+          <target>Code axe analytique</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Setup Posting Group Subvention - Field Code - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3303847119 - Field 2623957639 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Dimension</source>
+          <target>Axe analytique</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Setup Posting Group Subvention - Field Dimension Code - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3303847119 - Field 1129476013 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Global Posting Group No.</source>
+          <target>N° groupe comptabilisation global</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Setup Posting Group Subvention - Field Global Posting Group No. - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3303847119 - Field 749447638 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Last Modified Date Time</source>
+          <target>Date-heure dernière modification</target>
+          <target>Date/heure dern. modif.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Setup Posting Group Subvention - Field Last Modified Date Time - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3303847119 - Field 2961552353 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Name</source>
+          <target>Nom</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Setup Posting Group Subvention - Field Name - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3303847119 - Field 1915851633 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Posting Group</source>
+          <target>Groupe comptabilisation</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Setup Posting Group Subvention - Field Posting Group - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2934575338 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Subvention Job Ledger Summary</source>
+          <target>Résumé du registre des travaux subventionnés</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Subvention Job Summary - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2934575338 - Method 943400692 - NamedType 1302975608" size-unit="char" translate="yes" xml:space="preserve">
+          <source>%1\You cannot use the same dimension twice in the same setup.</source>
+          <target>%1\Vous ne pouvez pas utiliser le même axe analytique deux fois dans le même paramètrage.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Subvention Job Summary - Method UpdateDimValueGlobalDimNo - NamedType Text023</note>
+        </trans-unit>
+        <trans-unit id="Table 2934575338 - Field 1998522151 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Billable Amount</source>
+          <target>Montant facturable</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Subvention Job Summary - Field Billable Amount - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2934575338 - Field 2927622491 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Budget Amount</source>
+          <target>Montant budget</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Subvention Job Summary - Field Budget Amount - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2934575338 - Field 3461834954 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Description</source>
+          <target>Description</target>
+          <target>Désignation</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Subvention Job Summary - Field Description - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2934575338 - Field 1303377601 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Dimension 1</source>
+          <target>Axe analytique 1</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Subvention Job Summary - Field Global Dimension 1 Code - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2934575338 - Field 1337243520 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Dimension 2</source>
+          <target>Axe analytique 2</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Subvention Job Summary - Field Global Dimension 2 Code - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2934575338 - Field 2308462143 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Dimension 2</source>
+          <target>Axe analytique 2</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Subvention Job Summary - Field Global Dimension 3 Code - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2934575338 - Field 4105396539 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Invoiced Amount</source>
+          <target>Montant facturé</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Subvention Job Summary - Field Invoiced Amount - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2934575338 - Field 1908272084 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Job No.</source>
+          <target>N° projet</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Subvention Job Summary - Field Job No. - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2934575338 - Field 4214889165 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Job Planning Line No.</source>
+          <target>Ligne plannig line projet</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Subvention Job Summary - Field Job Planning Line No. - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2934575338 - Field 405681708 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Shortcut Dimension 5 Code</source>
+          <target>Code raccourci axe 5</target>
+          <target>Code raccourci axe 5</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Subvention Job Summary - Field Shortcut Dimension 5 Code - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2934575338 - Field 343716862 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Subvention No.</source>
+          <target>N° subvention</target>
+          <target>Numéro de subvention</target>
+          <target>Liste des subventions</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Subvention Job Summary - Field Subvention No. - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3971151101 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Subvention Line</source>
+          <target>Ligne subvention</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Subvention Line - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3971151101 - Field 609008577 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Actual Settlement Date</source>
+          <target>Date réelle du règlement</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Subvention Line - Field Actual Settlement Date - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3971151101 - Field 636392376 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Amount</source>
+          <target>Montant</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Subvention Line - Field Amount - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3971151101 - Field 1882612857 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Expected Settlement Date</source>
+          <target>Date de règlement prévisionnelle</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Subvention Line - Field Expected Settlement Date - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3971151101 - Field 2991555307 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Job Description</source>
+          <target>Description projet</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Subvention Line - Field Job Description - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3971151101 - Field 1908272084 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Job No.</source>
+          <target>N° projet</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Subvention Line - Field Job No. - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3971151101 - Field 1047576941 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Job Shortcut Dimension 1 Code</source>
+          <target>Axe analytique 1</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Subvention Line - Field Job Shortcut Dimension 1 Code - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3971151101 - Field 1621383884 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Job Shortcut Dimension 2 Code</source>
+          <target>axe analytique 2</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Subvention Line - Field Job Shortcut Dimension 2 Code - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3971151101 - Field 3735125163 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Job Shortcut Dimension 3 Code</source>
+          <target>axe analytique 3</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Subvention Line - Field Job Shortcut Dimension 3 Code - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3971151101 - Field 3320823955 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Line No.</source>
+          <target>N° ligne</target>
+          <target>Numéro de ligne</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Subvention Line - Field Line No. - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3971151101 - Field 343716862 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Subvention No.</source>
+          <target>N° subvention</target>
+          <target>Numéro de subvention</target>
+          <target>Liste des subventions</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Subvention Line - Field Subvention No. - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1429623309 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Subvention Monthly Overview</source>
+          <target>Aperçu mensuel</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Subvention Monthly Overview - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1429623309 - Field 1246733275 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Consumption Amount</source>
+          <target>Montant consommé</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Subvention Monthly Overview - Field Consumption Amount - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1429623309 - Field 1303377601 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Dimension 1</source>
+          <target>Axe analytique 1</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Subvention Monthly Overview - Field Global Dimension 1 Code - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1429623309 - Field 3465500804 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Mois</source>
+          <target>Mois</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Subvention Monthly Overview - Field Month - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1429623309 - Field 3729444585 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Nom du mois</source>
+          <target>Nom du mois</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Subvention Monthly Overview - Field Month Name - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1429623309 - Field 912261439 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Période</source>
+          <target>Période</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Subvention Monthly Overview - Field Period - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1429623309 - Field 343716862 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Subvention ID</source>
+          <target>N° Subvention</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Subvention Monthly Overview - Field Subvention No. - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1429623309 - Field 3692706522 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Total Amount</source>
+          <target>Montant total</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Subvention Monthly Overview - Field Total Amount - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1429623309 - Field 1355647453 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Total Consumption Amount</source>
+          <target>Total Montant consommé</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Subvention Monthly Overview - Field Total Consumption Amount - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1429623309 - Field 2704364727 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Écart</source>
+          <target>Écart</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Subvention Monthly Overview - Field Variance - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1429623309 - Field 2832340769 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Année</source>
+          <target>Année</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Subvention Monthly Overview - Field Year - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 866483512 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Subvention Period Summary</source>
+          <target>Résumé de la période de subvention</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Subvention Period Summary - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 866483512 - Field 2685983588 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Budgeted Amount</source>
+          <target>Montant budgété</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Subvention Period Summary - Field Budgeted Amount - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 866483512 - Field 331178208 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Consumed Amount</source>
+          <target>Montant consommé</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Subvention Period Summary - Field Consumed Amount - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 866483512 - Field 469475598 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Period No.</source>
+          <target>N° période</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Subvention Period Summary - Field Period No. - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 866483512 - Field 2729284917 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Received Amount</source>
+          <target>Montant reçu</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Subvention Period Summary - Field Received Amount - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 866483512 - Field 2975378708 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Remaining Amount</source>
+          <target>Montant ouvert</target>
+          <target>Montant restant</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Subvention Period Summary - Field Remaining Amount - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 866483512 - Field 2996183335 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Scheduled Amount</source>
+          <target>Montant prévu</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Subvention Period Summary - Field Scheduled Amount - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 866483512 - Field 343716862 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Subvention No.</source>
+          <target>Liste des subventions</target>
+          <target>Numéro de subvention</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Subvention Period Summary - Field Subvention No. - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 3048027939 - NamedType 2756586714" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Time Sheet: %1 for dates prior to the Employment Date: %2  for Resource user.Do you still want to submit open lines?</source>
+          <target>Feuille de temps : %1 pour les dates antérieures à la date d’emploi : %2 pour l’utilisateur de la ressource. Souhaitez-vous quand même soumettre des lignes ouvertes ?</target>
+          <note from="Developer" annotates="general" priority="2">%1=Time Sheet No; %2= Resource Employment Date</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Batch Time Sheet Approve - NamedType EmploymentQst</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 3048027939 - NamedType 3004040435" size-unit="char" translate="yes" xml:space="preserve">
+          <source>%1 Time Sheet Lines are approved and %2 are ignored.</source>
+          <target>%1 Ligne(s) feuille(s) de temps est/sont Approuvée(s) et %2 est/sont ignorée(s).</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Batch Time Sheet Approve - NamedType Msg</note>
+        </trans-unit>
+        <trans-unit id="Page 1768802566 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Subvention</source>
+          <target>Subvention</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="" priority="3">Page ALMSub_Subvention Card - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1768802566 - NamedType 78454779" size-unit="char" translate="yes" xml:space="preserve">
+          <source>We cannot perform this action, because you havent't set up the Power BI integration.</source>
+          <target>Nous ne pouvons pas effectuer cette action, car vous n'avez pas configuré l'intégration Power BI.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page ALMSub_Subvention Card - NamedType UserDidNotAcceptPowerBITermsErr</note>
+        </trans-unit>
+        <trans-unit id="Page 1768802566 - Control 584157061 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the value of the Approval Date field.</source>
+          <target>Spécifie la valeur du champ Date d'approbation.</target>
+          <note from="Developer" annotates="general" priority="2">%</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page ALMSub_Subvention Card - Control Approval Date - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 1768802566 - Control 3461834954 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the value of the Description field.</source>
+          <target>Spécifie la valeur du champ Description.</target>
+          <note from="Developer" annotates="general" priority="2">%</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page ALMSub_Subvention Card - Control Description - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 1768802566 - Control 2649176925 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the value of the End Date field.</source>
+          <target>Spécifie la valeur du champ Date de fin.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page ALMSub_Subvention Card - Control End Date - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 1768802566 - Control 3448139838 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the value of the Funding Organization field.</source>
+          <target>Spécifie la valeur du champ Organisation de financement.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page ALMSub_Subvention Card - Control Funding Organization - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 1768802566 - Control 358029708 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Receipt Date</source>
+          <target>Date de réception</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page ALMSub_Subvention Card - Control Receipt Date - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1768802566 - Control 513339096 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the value of the Status field.</source>
+          <target>Spécifie la valeur du champ Statut.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page ALMSub_Subvention Card - Control Status - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 1768802566 - Control 3781646986 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the value of the Subvention Duration (Years) field.</source>
+          <target>Spécifie la valeur du champ Durée de la subvention (années).</target>
+          <note from="Developer" annotates="general" priority="2">%</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page ALMSub_Subvention Card - Control Subvention Duration (Years) - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 1768802566 - Control 3888648566 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the value of the Subvention Name field.</source>
+          <target>Spécifie la valeur du champ Nom de la subvention.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page ALMSub_Subvention Card - Control Subvention Name - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 1768802566 - Control 343716862 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the value of the Subvention No. field.</source>
+          <target>Spécifie la valeur du champ Numéro de subvention.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page ALMSub_Subvention Card - Control Subvention No. - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 1768802566 - Control 1242119031 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the value of the Subvention Type field.</source>
+          <target>Spécifie la valeur du champ Type de subvention.</target>
+          <note from="Developer" annotates="general" priority="2">%</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page ALMSub_Subvention Card - Control Subvention Type - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 1768802566 - Control 960889345 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Subvention Constaté</source>
+          <target>Subvention constaté</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page ALMSub_Subvention Card - Control SubventionGLEntryListPart - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1768802566 - Control 1898525930 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Paiement subvention</source>
+          <target>Paiement subvention</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page ALMSub_Subvention Card - Control SubventionGLEntryListPart1 - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1409071968 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Subvention List</source>
+          <target>Liste des subventions</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page ALMSub_Subvention List - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1409071968 - Control 3448139838 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the value of the Funding Organization field.</source>
+          <target>Spécifie la valeur du champ Organisation de financement.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page ALMSub_Subvention List - Control Funding Organization - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 1409071968 - Control 2948189883 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the value of the Subvention Name field.</source>
+          <target>Spécifie la valeur du champ Nom de la subvention.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page ALMSub_Subvention List - Control Grant Name - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 1409071968 - Control 3722322667 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the value of the Subvention No. field.</source>
+          <target>Spécifie la valeur du champ Numéro de subvention.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page ALMSub_Subvention List - Control Grant No. - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 1409071968 - Control 513339096 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the value of the Status field.</source>
+          <target>Spécifie la valeur du champ Statut.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page ALMSub_Subvention List - Control Status - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2486079876 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Analyse par Projet</source>
+          <target>Analyse par Projet</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="NAB AL Tool Refresh Xlf" annotates="general" priority="3">New translation.</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page ALM_ProjectAnalysis - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 2486079876 - Control 2777694911 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>% du Total Global</source>
+          <target>% du Total Global</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="NAB AL Tool Refresh Xlf" annotates="general" priority="3">New translation.</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page ALM_ProjectAnalysis - Control Allocation % - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 2893956408 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Analyse par Ressource et Projet</source>
+          <target>Analyse par Ressource et Projet</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="NAB AL Tool Refresh Xlf" annotates="general" priority="3">New translation.</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page ALM_ResProjectAnalysis - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 2893956408 - Control 539546824 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Filtre Période</source>
+          <target>Filtre Période</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="NAB AL Tool Refresh Xlf" annotates="general" priority="3">New translation.</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page ALM_ResProjectAnalysis - Control DateFilter - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 512421114 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Funding Organization</source>
+          <target>Organisme de financement</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Funding Organization Card - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 512421114 - Control 664764651 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Cumulative Amount</source>
+          <target>Montant cumulé</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Funding Organization Card - Control Cumulative Amount - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 512421114 - Control 2639525805 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Duration (Years)</source>
+          <target>Durée (Année)</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Funding Organization Card - Control Duration (Years) - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 512421114 - Control 4047539237 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Funding Organization Description</source>
+          <target>Description Organisme de financement</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Funding Organization Card - Control Funding Organization Desc - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 512421114 - Control 1915615823 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Funding Organization No.</source>
+          <target>Code Organisme de financement</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Funding Organization Card - Control Funding Organization No. - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 512421114 - Control 1242119031 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Subvention Type</source>
+          <target>Type de subvention</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Funding Organization Card - Control Subvention Type - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 512421114 - Action 1226036637 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Post Installment</source>
+          <target>Valider</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Funding Organization Card - Action PostInstallment - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 2444959100 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Funding Organization</source>
+          <target>Organisme de financement</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Funding Organization List - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 2444959100 - Control 2639525805 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the duration in years for the funding organization.</source>
+          <target>Spécifie la durée en années pour l'organisme de financement.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Funding Organization List - Control Duration (Years) - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2444959100 - Control 2639525805 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Duration (Years)</source>
+          <target>Durée (Année)</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Funding Organization List - Control Duration (Years) - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 2444959100 - Control 4047539237 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the description of the funding organization.</source>
+          <target>Spécifie la description de l'organisme de financement.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Funding Organization List - Control Funding Organization Desc - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2444959100 - Control 4047539237 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Funding Organization Description</source>
+          <target>Description Organisme de financement</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Funding Organization List - Control Funding Organization Desc - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 2444959100 - Control 1915615823 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the funding organization number.</source>
+          <target>Spécifie le numéro de l'organisme de financement.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Funding Organization List - Control Funding Organization No. - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2444959100 - Control 1915615823 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Funding Organization No.</source>
+          <target>Code Organisme de financement</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Funding Organization List - Control Funding Organization No. - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 2444959100 - Control 1242119031 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the type of subvention associated with the funding organization.</source>
+          <target>Spécifie le type de subvention associé à l'organisme de financement.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Funding Organization List - Control Subvention Type - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2444959100 - Control 1242119031 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Subvention Type</source>
+          <target>Type de subvention</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Funding Organization List - Control Subvention Type - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 500118988 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Invoicing Monthes</source>
+          <target>Mois Facturés</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Invoicing Monthes List - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1469315208 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Job Selection</source>
+          <target>Sélection Projet</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page LookupJobTimeSheetPage - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 629926261 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Resource Cost History</source>
+          <target>Historique des coûts des ressources</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Resource Cost History - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 629926261 - Control 458406397 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Ending Date</source>
+          <target>Date fin</target>
+          <target>Date de fin</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="NAB AL Tool Refresh Xlf" annotates="general" priority="3">Suggested translation inserted.</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Resource Cost History - Control Ending Date - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 629926261 - Control 3320823955 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Line No.</source>
+          <target>N° ligne</target>
+          <target>Numéro de ligne</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Resource Cost History - Control Line No. - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 629926261 - Control 3961767479 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Resource No.</source>
+          <target>Resource No.</target>
+          <target>N° Ressource</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Resource Cost History - Control Resource No. - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 629926261 - Control 460889064 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Starting Date</source>
+          <target>Date début</target>
+          <target>Date de début</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="NAB AL Tool Refresh Xlf" annotates="general" priority="3">Suggested translation inserted.</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Resource Cost History - Control Starting Date - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 629926261 - Control 381961415 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Unit Cost</source>
+          <target>Coût unitaire</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Resource Cost History - Control Unit Cost - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1095067295 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Resource PM Link</source>
+          <target>Liens de gestion de projet</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Resource PM Link Subform - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1095067295 - Control 863923670 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Project No.</source>
+          <target>N° projet</target>
+          <target>N° de projet</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Resource PM Link Subform - Control Project No. - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1095067295 - Control 3063762278 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Resource Group No.</source>
+          <target>N° groupe ressources</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Resource PM Link Subform - Control Resource Group No. - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1095067295 - Control 2902851687 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Resource Name</source>
+          <target>Nom ressource</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Resource PM Link Subform - Control Resource Name - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1095067295 - Control 3961767479 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Resource No.</source>
+          <target>Resource No.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Resource PM Link Subform - Control Resource No. - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3303847119 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Setup Posting Group Subvention</source>
+          <target>Paramètre groupe comptabilisation subvention</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Setup Posting Group Subvention - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 2433486748 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Subvention G/L Entry ListPart</source>
+          <target>Ecriture comptable subvention</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Subvention G/L Entry ListPart - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 316029453 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Consumed Budget Per Project</source>
+          <target>Budget consommé par projet</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Subvention Job Lines Sub - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1429623309 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Consommation mensuelle</source>
+          <target>Aperçu mensuel</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Subvention Monthly Overview - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1909394730 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Résumé par Période de Subvention</source>
+          <target>Résumé par Période de Subvention</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Subvention Period Summary List - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1909394730 - Action 317009882 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Charger les données</source>
+          <target>Charger les données</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Subvention Period Summary List - Action LoadData - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1628324198 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Team Time Sheet Lines</source>
+          <target>Consultation des lignes de temps équipe</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Team Time Sheet Lines - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1628324198 - Method 2191249841 - NamedType 1384384158" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Mon</source>
+          <target>Lun</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Team Time Sheet Lines - Method SetWeekDaysOrder - NamedType MondayLbl</note>
+        </trans-unit>
+        <trans-unit id="Page 1628324198 - Method 2191249841 - NamedType 1364520259" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Tue</source>
+          <target>Mar</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Team Time Sheet Lines - Method SetWeekDaysOrder - NamedType TuesdayLbl</note>
+        </trans-unit>
+        <trans-unit id="Page 1628324198 - Method 2191249841 - NamedType 845859916" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Wed</source>
+          <target>Mer</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Team Time Sheet Lines - Method SetWeekDaysOrder - NamedType WednesdayLbl</note>
+        </trans-unit>
+        <trans-unit id="Page 1628324198 - Method 2191249841 - NamedType 2260869394" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Thu</source>
+          <target>Jeu</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Team Time Sheet Lines - Method SetWeekDaysOrder - NamedType ThursdayLbl</note>
+        </trans-unit>
+        <trans-unit id="Page 1628324198 - Method 2191249841 - NamedType 3697002909" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Fri</source>
+          <target>Ven</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Team Time Sheet Lines - Method SetWeekDaysOrder - NamedType FridayLbl</note>
+        </trans-unit>
+        <trans-unit id="Page 1628324198 - Method 2191249841 - NamedType 1716921729" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Sat</source>
+          <target>Sam</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Team Time Sheet Lines - Method SetWeekDaysOrder - NamedType SaturdayLbl</note>
+        </trans-unit>
+        <trans-unit id="Page 1628324198 - Method 2191249841 - NamedType 541596170" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Sun</source>
+          <target>Dim</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Team Time Sheet Lines - Method SetWeekDaysOrder - NamedType SundayLbl</note>
+        </trans-unit>
+        <trans-unit id="Page 1628324198 - Control 57370450 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies if the time sheet line has been archived.</source>
+          <target>Spécifie si la ligne feuille de temps a été archivée.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Team Time Sheet Lines - Control Archived - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 1628324198 - Control 57370450 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Archived</source>
+          <target>Archivé</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Team Time Sheet Lines - Control Archived - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1628324198 - Control 1191741737 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the assembly order number that is associated with the time sheet line.</source>
+          <target>Spécifie le numéro d'ordre d'assemblage associé à la ligne de feuille de temps.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Team Time Sheet Lines - Control Assembly Order No. - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 1628324198 - Control 1504045620 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies a list of standard absence codes, from which you may select one.</source>
+          <target>Spécifie la liste des codes motif absence standard, parmi lesquels vous pouvez faire une sélection.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Team Time Sheet Lines - Control Cause of Absence Code - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 1628324198 - Control 1290961796 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies if the usage that you are posting is chargeable.</source>
+          <target>Indique si l'activité que vous validez est facturable.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Team Time Sheet Lines - Control Chargeable - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 1628324198 - Control 3461834954 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies a description of the time sheet line.</source>
+          <target>Spécifie une description de la ligne de feuille de temps.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Team Time Sheet Lines - Control Description - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 1628324198 - Control 3616567109 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the number of hours registered for this day.</source>
+          <target>Spécifie le nombre d’heures enregistrées pour ce jour.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Team Time Sheet Lines - Control Field1 - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 1628324198 - Control 2978870492 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the number of hours registered for this day.</source>
+          <target>Spécifie le nombre d’heures enregistrées pour ce jour.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Team Time Sheet Lines - Control Field2 - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 1628324198 - Control 2341173875 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the number of hours registered for this day.</source>
+          <target>Spécifie le nombre d’heures enregistrées pour ce jour.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Team Time Sheet Lines - Control Field3 - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 1628324198 - Control 1703477258 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the number of hours registered for this day.</source>
+          <target>Spécifie le nombre d’heures enregistrées pour ce jour.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Team Time Sheet Lines - Control Field4 - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 1628324198 - Control 1065780641 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the number of hours registered for this day.</source>
+          <target>Spécifie le nombre d’heures enregistrées pour ce jour.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Team Time Sheet Lines - Control Field5 - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 1628324198 - Control 428084024 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the number of hours registered for this day.</source>
+          <target>Spécifie le nombre d’heures enregistrées pour ce jour.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Team Time Sheet Lines - Control Field6 - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 1628324198 - Control 4085354703 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the number of hours registered for this day.</source>
+          <target>Spécifie le nombre d’heures enregistrées pour ce jour.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Team Time Sheet Lines - Control Field7 - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 1628324198 - Control 2199848176 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the ending date for a time sheet.</source>
+          <target>Spécifie la date de fin d'une feuille de temps.</target>
+          <target>Spécifie la date de fin d’une feuille de temps.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Team Time Sheet Lines - Control Header Ending Date - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 1628324198 - Control 2199848176 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Ending Date</source>
+          <target>Date fin</target>
+          <target>Date de fin</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Team Time Sheet Lines - Control Header Ending Date - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1628324198 - Control 2244912014 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the number of the resource for the time sheet.</source>
+          <target>Spécifie le numéro de la ressource pour la feuille de temps.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Team Time Sheet Lines - Control Header Resource No. - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 1628324198 - Control 2244912014 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Resource No.</source>
+          <target>Resource No.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Team Time Sheet Lines - Control Header Resource No. - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1628324198 - Control 2771584213 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the starting date for a time sheet.</source>
+          <target>Spécifie la date de début d'une feuille de temps.</target>
+          <target>Spécifie la date de début d’une feuille de temps.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Team Time Sheet Lines - Control Header Starting Date - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 1628324198 - Control 2771584213 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Starting Date</source>
+          <target>Date début</target>
+          <target>Date de début</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Team Time Sheet Lines - Control Header Starting Date - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1628324198 - Control 1908272084 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the number for the project that is associated with the time sheet line.</source>
+          <target>Indique le numéro de la tâche projet associé à la ligne feuille de temps.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Team Time Sheet Lines - Control Job No. - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 1628324198 - Control 561421623 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the number of the related project task.</source>
+          <target>Indique le numéro de la tâche projet associée.</target>
+          <target>Spécifie le numéro de la tâche projet associée.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Team Time Sheet Lines - Control Job Task No. - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 1628324198 - Control 2902851687 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the name of the resource for the time sheet.</source>
+          <target>Spécifie le nom de la ressource pour la feuille de temps.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Team Time Sheet Lines - Control Resource Name - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 1628324198 - Control 2902851687 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Resource Name</source>
+          <target>Nom de la ressource</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Team Time Sheet Lines - Control Resource Name - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1628324198 - Control 513339096 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies information about the status of a time sheet line.</source>
+          <target>Indique des informations sur le statut de la ligne de feuille de temps.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Team Time Sheet Lines - Control Status - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 1628324198 - Control 2642451359 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the number of the related document.</source>
+          <target>Spécifie le numéro du document associé.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Team Time Sheet Lines - Control Time Sheet No. - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 1628324198 - Control 346344467 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the total number of hours that have been entered on a time sheet.</source>
+          <target>Spécifie le nombre total d'heures entrées dans une feuille de temps.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Team Time Sheet Lines - Control Total Quantity - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 1628324198 - Control 346344467 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Total</source>
+          <target>Total</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Team Time Sheet Lines - Control Total Quantity - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1628324198 - Control 1878130204 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the type of time sheet line.</source>
+          <target>Spécifie le type de ligne feuille de temps.</target>
+          <target>Spécifie le type de ligne de feuille de temps.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Team Time Sheet Lines - Control Type - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 1628324198 - Control 3618073952 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies which work type the resource applies to. Prices are updated based on this entry.</source>
+          <target>Spécifie le type travail auquel la ressource s'applique. Les prix sont mis à jour en se basant sur cette valeur.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Team Time Sheet Lines - Control Work Type Code - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 1628324198 - Action 127477706 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Open Time Sheet Card for the record.</source>
+          <target>Ouvrez la fiche de feuille de temps pour l’enregistrement.</target>
+          <target>Ouvrez la carte de feuille de temps pour l’enregistrement.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Team Time Sheet Lines - Action OpenTimeSheet - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 1628324198 - Action 127477706 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Open Time Sheet Card</source>
+          <target>Ouvrir la fiche de feuille de temps</target>
+          <target>Ouvrir la carte de feuille de temps</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Team Time Sheet Lines - Action OpenTimeSheet - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1628324198 - Action 1398367552 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Use this action to reset Status filter.</source>
+          <target>Utilisez cette action pour réinitialiser le filtre de statut.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Team Time Sheet Lines - Action ViewAll - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 1628324198 - Action 1398367552 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>View All</source>
+          <target>Afficher tout</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Team Time Sheet Lines - Action ViewAll - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1628324198 - Action 3699247915 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Use this action to set filter Status = Open.</source>
+          <target>Utilisez cette action pour définir le statut du filtre = Ouvert.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Team Time Sheet Lines - Action ViewOpen - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 1628324198 - Action 3699247915 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>View Open</source>
+          <target>Afficher les documents ouverts</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Team Time Sheet Lines - Action ViewOpen - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1628324198 - Action 4248071592 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Use this action to set filter Status = Submitted.</source>
+          <target>Utilisez cette action pour définir le statut du filtre = Soumis.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Team Time Sheet Lines - Action ViewSubmitted - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 1628324198 - Action 4248071592 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>View Submitted</source>
+          <target>Afficher les documents soumis</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Team Time Sheet Lines - Action ViewSubmitted - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1628324198 - Action 3383493608 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Process</source>
+          <target>Traitement</target>
+          <target>Processus</target>
+          <target>Traiter</target>
+          <note from="Developer" annotates="general" priority="2">Generated from the PromotedActionCategories property index 1.</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Team Time Sheet Lines - Action Category_Process - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1628324198 - Action 2794310102 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>View All</source>
+          <target>Afficher tout</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Team Time Sheet Lines - Action Category_FilterLines - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 3488264303 - Control 570634918 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 4050813720">
+          <source>Specifies the value of the Subventions No. Series field.</source>
+          <target>Specifies the value of the Subventions No. Series field.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension ALMFFGeneral Ledger Setup Ext - Control Subventions No. Series - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 3488264303 - Control 570634918 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 4050813720">
+          <source>Subventions No. Series</source>
+          <target>Souche des subventions</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension ALMFFGeneral Ledger Setup Ext - Control Subventions No. Series - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 2616784248 - Control 343716862 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 1638686336">
+          <source>N° Subvention</source>
+          <target>N° Subvention</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension CashReceiptExt - Control Subvention No. - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 2189319958 - Control 3502303823 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 4010542053">
+          <source>Project Type</source>
+          <target>Type projet</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension Job Card Ext - Control Project Type - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 896641542 - Action 341407396 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 4002999261">
+          <source>Archive time sheets.</source>
+          <target>Archivez les feuilles de temps.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension Manager TimeSheet List Ext - Action MoveTimeSheetsToArchive1 - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 896641542 - Action 341407396 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 4002999261">
+          <source>Move Time Sheets to Archive</source>
+          <target>Transfert feuilles de temps vers archive</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension Manager TimeSheet List Ext - Action MoveTimeSheetsToArchive1 - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 896641542 - Action 807682288 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 4002999261">
+          <source>Validate all submitted timesheets.</source>
+          <target>Valider toutes les feuilles de temps soumises.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension Manager TimeSheet List Ext - Action Approve In Batch - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 896641542 - Action 807682288 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 4002999261">
+          <source>Approve In Batch</source>
+          <target>Valider par lot</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension Manager TimeSheet List Ext - Action Approve In Batch - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 2113873361 - Action 3198227758 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 1580859378">
+          <source>Analyse Interne</source>
+          <target>Analyse Interne</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="NAB AL Tool Refresh Xlf" annotates="general" priority="3">New translation.</note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension Resource Card Ext - Action ALM_InternalAnalysis - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 2113873361 - Action 2446034822 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 1580859378">
+          <source>Resource Cost History</source>
+          <target>Historique des coûts des ressources</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="NAB AL Tool Refresh Xlf" annotates="general" priority="3">Suggested translation inserted.</note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension Resource Card Ext - Action ALM_OpenCostHistory - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 2113873361 - Control 635529546 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 1580859378">
+          <source>Project Manager</source>
+          <target>Chef de projet</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension Resource Card Ext - Control Project Manager - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 2113873361 - Control 270816758 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 1580859378">
+          <source>Resource Type</source>
+          <target>Type ressource</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension Resource Card Ext - Control Resource Type - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 2113873361 - Control 3583990703 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 1580859378">
+          <source>Team members linked to this Project Manager</source>
+          <target>Membres de l'équipe liés à ce chef de projet</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension Resource Card Ext - Control Project Management Links - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 2113873361 - Control 1095067295 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 1580859378">
+          <source></source>
+          <target></target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="NAB AL Tool Refresh Xlf" annotates="general" priority="3">Source contains only white-space, consider using 'Locked = true' to avoid translation of unnecessary texts. This note can be toggled with the setting 'NAB.PreferLockedTranslations'.</note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension Resource Card Ext - Control Resource PM Link Subform - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 676947545 - Control 109370979 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 3596255338">
+          <source>Posted Exists</source>
+          <target>Le statut Validé existe</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension Time Sheet Card Ext - Control Posted Exists - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 676947545 - Control 270816758 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 3596255338">
+          <source>Resource Type</source>
+          <target>Type ressource</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension Time Sheet Card Ext - Control Resource Type - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 4150781216 - Control 3069518336 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 2244875407">
+          <source>Project No.</source>
+          <target>N° projet</target>
+          <target>N° de projet</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension Time Sheet Lines Subform Ext - Control New Job No. - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 4150781216 - Control 795220619 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 2244875407">
+          <source>Project Task No.</source>
+          <target>N° tâche projet</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension Time Sheet Lines Subform Ext - Control New Job Task No. - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 4150781216 - Control 2123123692 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 2244875407">
+          <source>Posted</source>
+          <target>Validé</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension Time Sheet Lines Subform Ext - Control Posted1 - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 4150781216 - Control 270816758 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 2244875407">
+          <source>Resource Type</source>
+          <target>Type ressource</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension Time Sheet Lines Subform Ext - Control Resource Type - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 4027558011 - Action 4041936327 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 3002354636">
+          <source>Open the overall view of the times entered by your team members.</source>
+          <target>Ouvrir la vue globale des temps saisis par les membres de votre équipe.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension TimeSheet List Ext - Action ViewTeamLines - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 4027558011 - Action 4041936327 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 3002354636">
+          <source>Consulter les lignes de l'équipe</source>
+          <target>Consulter les lignes de l'équipe</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension TimeSheet List Ext - Action ViewTeamLines - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="TableExtension 71500435 - Field 343716862 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 2825951060">
+          <source>Subvention No.</source>
+          <target>N° subvention</target>
+          <target>Numéro de subvention</target>
+          <target>Liste des subventions</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">TableExtension G/L Entry Ext - Field Subvention No. - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="TableExtension 4050813720 - NamedType 178456249" size-unit="char" translate="yes" xml:space="preserve" al-object-target="TableExtension 4050813720">
+          <source>Posting Group %1</source>
+          <target>Groupe comptabilisation %1</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">TableExtension General Ledger Setup - NamedType TxtPostingGroup</note>
+        </trans-unit>
+        <trans-unit id="TableExtension 4050813720 - Field 2135220621 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 4050813720">
+          <source>Posting Group Subvention 1</source>
+          <target>Groupe comptabilisation subvention 1</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">TableExtension General Ledger Setup - Field Posting Group Subvention 1 - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="TableExtension 4050813720 - Field 1497524004 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 4050813720">
+          <source>Posting Group Subvention 2</source>
+          <target>Groupe comptabilisation subvention 2</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">TableExtension General Ledger Setup - Field Posting Group Subvention 2 - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="TableExtension 4050813720 - Field 859827387 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 4050813720">
+          <source>Posting Group Subvention 3</source>
+          <target>Groupe comptabilisation subvention 3</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">TableExtension General Ledger Setup - Field Posting Group Subvention 3 - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="TableExtension 4050813720 - Field 222130770 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 4050813720">
+          <source>Posting Group Subvention 4</source>
+          <target>Groupe comptabilisation subvention 4</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">TableExtension General Ledger Setup - Field Posting Group Subvention 4 - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="TableExtension 4050813720 - Field 3879401449 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 4050813720">
+          <source>Posting Group Subvention 5</source>
+          <target>Groupe comptabilisation subvention 5</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">TableExtension General Ledger Setup - Field Posting Group Subvention 5 - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="TableExtension 4050813720 - Field 3241704832 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 4050813720">
+          <source>Posting Group Subvention 6</source>
+          <target>Groupe comptabilisation subvention 6</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">TableExtension General Ledger Setup - Field Posting Group Subvention 6 - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="TableExtension 4050813720 - Field 2604008215 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 4050813720">
+          <source>Posting Group Subvention 7</source>
+          <target>Groupe comptabilisation subvention 7</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">TableExtension General Ledger Setup - Field Posting Group Subvention 7 - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="TableExtension 4050813720 - Field 1966311598 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 4050813720">
+          <source>Posting Group Subvention 8</source>
+          <target>Groupe comptabilisation subvention 8</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">TableExtension General Ledger Setup - Field Posting Group Subvention 8 - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="TableExtension 4050813720 - Field 570634918 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 4050813720">
+          <source>Subventions No. Series</source>
+          <target>Souche des subventions</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">TableExtension General Ledger Setup - Field Subventions No. Series - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="TableExtension 1389322310 - Field 343716862 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 1806786327">
+          <source>Subvention No.</source>
+          <target>N° subvention</target>
+          <target>Numéro de subvention</target>
+          <target>Liste des subventions</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">TableExtension GenJournalLineExt - Field Subvention No. - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="TableExtension 1148658026 - Field 3502303823 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 2818324089">
+          <source>Project Type</source>
+          <target>Type projet</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">TableExtension JobExt - Field Project Type - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="TableExtension 2389217855 - Field 1303377601 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 1537641792">
+          <source>Global Dimension 1 Code</source>
+          <target>Code axe analytique principal 1</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">TableExtension JobPlanningLineExt - Field Global Dimension 1 Code - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="TableExtension 2389217855 - Field 1337243520 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 1537641792">
+          <source>Global Dimension 2 Code</source>
+          <target>Code Axe analytique principal 2</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">TableExtension JobPlanningLineExt - Field Global Dimension 2 Code - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="TableExtension 3903578189 - Field 1019244540 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 348912950">
+          <source>MAD</source>
+          <target>MAD</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="NAB AL Tool Refresh Xlf" annotates="general" priority="3">New translation.</note>
+          <note from="Xliff Generator" annotates="general" priority="3">TableExtension Resource Extension - Field MAD - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="TableExtension 3903578189 - Field 635529546 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 348912950">
+          <source>Project Manager</source>
+          <target>Chef de projet</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">TableExtension Resource Extension - Field Project Manager - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="TableExtension 3903578189 - Field 270816758 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 348912950">
+          <source>Resource Type</source>
+          <target>Type ressource</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">TableExtension Resource Extension - Field Resource Type - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="TableExtension 287013816 - Field 956274887 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 3059602325">
+          <source>Final Invoiced Date</source>
+          <target>Date facturation finale</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">TableExtension Sales CrMemo Line Ext - Field Final Invoiced Date - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="TableExtension 2330225698 - Field 956274887 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 2079186865">
+          <source>Final Invoiced Date</source>
+          <target>Date facturation finale</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">TableExtension Sales Invoice Line Ext - Field Final Invoiced Date - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="TableExtension 1689814815 - Field 956274887 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 2903552224">
+          <source>Final Invoiced Date</source>
+          <target>Date facturation finale</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">TableExtension Sales Line Archive Ext - Field Final Invoiced Date - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="TableExtension 1846452001 - Field 956274887 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 2574427010">
+          <source>Final Invoiced Date</source>
+          <target>Date facturation finale</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">TableExtension Sales Line Ext - Field Final Invoiced Date - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="TableExtension 1881097809 - Field 956274887 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 1114148978">
+          <source>Final Invoiced Date</source>
+          <target>Date facturation finale</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">TableExtension Sales Shipment Line Ext - Field Final Invoiced Date - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="TableExtension 1725567608 - Field 635529546 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 1867541023">
+          <source>Project Manager</source>
+          <target>Chef de projet</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">TableExtension TimeSheetHeaderExt - Field Project Manager - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="TableExtension 1725567608 - Field 270816758 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 1867541023">
+          <source>Resource Type</source>
+          <target>Type ressource</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">TableExtension TimeSheetHeaderExt - Field Resource Type - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="TableExtension 594642391 - Field 3069518336 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 2062634808">
+          <source>Project No.</source>
+          <target>N° projet</target>
+          <target>N° de projet</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">TableExtension TimeSheetLineExt - Field New Job No. - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="TableExtension 594642391 - Field 795220619 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 2062634808">
+          <source>Project Task No.</source>
+          <target>N° tâche projet</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">TableExtension TimeSheetLineExt - Field New Job Task No. - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="TableExtension 594642391 - Field 635529546 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 2062634808">
+          <source>Project Manager</source>
+          <target>Chef de projet</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">TableExtension TimeSheetLineExt - Field Project Manager - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="TableExtension 594642391 - Field 2902851687 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 2062634808">
+          <source>Ressource Name</source>
+          <target>Nom ressource</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">TableExtension TimeSheetLineExt - Field Resource Name - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="TableExtension 594642391 - Field 3961767479 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 2062634808">
+          <source>Resource No.</source>
+          <target>N° Ressource</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">TableExtension TimeSheetLineExt - Field Resource No. - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="TableExtension 594642391 - Field 270816758 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 2062634808">
+          <source>Resource Type</source>
+          <target>Type ressource</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">TableExtension TimeSheetLineExt - Field Resource Type - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="TableExtension 594642391 - Change 35450067 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 2062634808">
+          <source>Posted</source>
+          <target>Validé</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">TableExtension TimeSheetLineExt - Change Posted - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 2102375775 - EnumValue 1281489413 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Partial</source>
+          <target>Partiel</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum ALMSub_Payment Status - EnumValue Partial - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 2102375775 - EnumValue 3481143665 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Pending</source>
+          <target>En attente</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum ALMSub_Payment Status - EnumValue Pending - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 2102375775 - EnumValue 3292759961 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Received</source>
+          <target>Reçu</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum ALMSub_Payment Status - EnumValue Received - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 1836695830 - EnumValue 2913119229 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Approved</source>
+          <target>Approuvé</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum ALMSub_Subvention Status - EnumValue Approved - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 1836695830 - EnumValue 4069904181 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Cancelled</source>
+          <target>Annulé</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum ALMSub_Subvention Status - EnumValue Cancelled - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 1836695830 - EnumValue 1778072510 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Closed</source>
+          <target>Terminée</target>
+          <target>Clôturé</target>
+          <target>Terminé</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum ALMSub_Subvention Status - EnumValue Closed - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 1836695830 - EnumValue 253238575 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Draft</source>
+          <target>Brouillon</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum ALMSub_Subvention Status - EnumValue Draft - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 1836695830 - EnumValue 356416822 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>InProgress</source>
+          <target>En cours</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum ALMSub_Subvention Status - EnumValue InProgress - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 1486183298 - EnumValue 3448339824 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Other</source>
+          <target>Autres</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum ALMSub_Subvention Type - EnumValue Other - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 1486183298 - EnumValue 3064074535 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Private</source>
+          <target>Privée</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum ALMSub_Subvention Type - EnumValue Private - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 1486183298 - EnumValue 3064246819 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Public</source>
+          <target>Publique</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum ALMSub_Subvention Type - EnumValue Public - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 48509838 - EnumValue 21616679 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Monthly</source>
+          <target>Mensuel</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum Periodicity BC - EnumValue Monthly - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 48509838 - EnumValue 3572459746 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Trimestrial</source>
+          <target>Trimestriel</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum Periodicity BC - EnumValue Trimestrial - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 48509838 - EnumValue 2683361118 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Yearly</source>
+          <target>Annuel</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum Periodicity BC - EnumValue Yearly - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 666155980 - EnumValue 338918576 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Administrative</source>
+          <target>Administrative</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum Project/Resource Type - EnumValue Administrative - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 666155980 - EnumValue 1514491819 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Not Administrative</source>
+          <target>Non administrative</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum Project/Resource Type - EnumValue Not Administrative - Property Caption</note>
+        </trans-unit>
+      </group>
+    </body>
+  </file>
+</xliff>

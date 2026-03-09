@@ -1,0 +1,25 @@
+htmlCopierModifier<script>document.addEventListener("DOMContentLoaded", function () {
+    // Replace with your actual valuesconst embedUrl = "https://app.powerbi.com/reportEmbed?reportId=YOUR_REPORT_ID&groupId=YOUR_GROUP_ID";
+    const accessToken = "YOUR_EMBED_TOKEN"; // Ideally retrieved from a secure service, not hardcodedconst reportId = "YOUR_REPORT_ID";
+
+    var models = window['powerbi-client'].models;
+
+    var embedContainer = document.createElement('div');
+    embedContainer.style.height = "100%";
+    embedContainer.style.width = "100%";
+    document.body.appendChild(embedContainer);
+
+    var config = {
+        type: 'report',
+        tokenType: models.TokenType.Embed,
+        accessToken: accessToken,
+        embedUrl: embedUrl,
+        id: reportId,
+        permissions: models.Permissions.All,
+        settings: {
+            filterPaneEnabled: false,
+            navContentPaneEnabled: true            }
+    };
+
+    powerbi.embed(embedContainer, config);
+});</script>

@@ -1,0 +1,38 @@
+{
+    "id": "56e21613-9ef4-4c65-bb48-a12a662e1b01",
+    "name": "Subvention Management",
+    "publisher": "ALMAKOM",
+    "version": "1.0.0.11",
+    "brief": "",
+    "description": "",
+    "privacyStatement": "https://www.almakom.ch/privacystatement",
+    "EULA": "https://www.almakom.ch/enduseragreement",
+    "help": "https://www.almakom.ch/help",
+    "url": "https://www.almakom.ch/",
+    "logo": "",
+    "platform": "26.0.0.0",
+    "application": "26.0.30643.32100",
+    "runtime": "15.0",
+    "dependencies": [
+        {
+            "id": "E4E86220-CAC0-4EC3-B853-7C2FA610399D",
+            "name": "PowerBI Reports",
+            "publisher": "Microsoft",
+            "version": "26.0.30643.32695"
+        }
+    ],
+    "idRanges": [
+        {
+            "from": 50100,
+            "to": 50149
+        }
+    ],
+    "resourceExposurePolicy": {
+        "allowDebugging": true,
+        "allowDownloadingSource": true,
+        "includeSourceInSymbolFile": true
+    },
+    "features": [
+        "TranslationFile"
+    ]
+}
